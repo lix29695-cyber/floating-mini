@@ -1,0 +1,45 @@
+name: Build TrollStore IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install xcodegen and ldid
+        run: brew install xcodegen ldid
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build (arm64, unsigned)
+        run: |
+          xcodebuild -project FloatingMini.xcodeproj \
+            -scheme FloatingMini \
+            -configuration Release \
+            -sdk iphoneos \
+            -arch arm64 \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: Pseudo-sign and package IPA
+        run: |
+          APP="build/Build/Products/Release-iphoneos/FloatingMini.app"
+          ldid -Sentitlements.plist "$APP/FloatingMini"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry FloatingMini-TrollStore.ipa Payload
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: FloatingMini-TrollStore
+          path: FloatingMini-TrollStore.ipa
