@@ -1,0 +1,31 @@
+name: FloatingMini
+options:
+  bundleIdPrefix: com.trollstore
+  deploymentTarget:
+    iOS: "14.0"
+  generateEmptyDirectories: true
+settings:
+  SWIFT_VERSION: "5.0"
+  TARGETED_DEVICE_FAMILY: "1,2"
+  CODE_SIGN_STYLE: Manual
+  CODE_SIGNING_ALLOWED: NO
+  CODE_SIGNING_REQUIRED: NO
+  IPHONEOS_DEPLOYMENT_TARGET: "14.0"
+  SDKROOT: iphoneos
+targets:
+  FloatingMini:
+    type: application
+    platform: iOS
+    sources:
+      - path: FloatingMini
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.trollstore.floatingmini
+        PRODUCT_NAME: FloatingMini
+        INFOPLIST_FILE: FloatingMini/Info.plist
+        CODE_SIGN_ENTITLEMENTS: entitlements.plist
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        GENERATE_INFOPLIST_FILE: NO
