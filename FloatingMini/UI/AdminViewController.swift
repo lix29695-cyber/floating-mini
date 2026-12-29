@@ -9,7 +9,7 @@ import UIKit
 struct AdminItem {
     let title: String
     let subtitle: String
-    let action: (UIViewController) -> Void
+    let action: (AdminListViewController) -> Void
 }
 
 // 通用层级列表：所有管理页共用，靠 reloadItems 动态重建数据
@@ -310,7 +310,7 @@ final class AdminViewController: AdminListViewController {
             eps().map { p in
                 AdminItem(title: p.name + " · " + p.quality, subtitle: p.url.isEmpty ? "（未填地址）" : p.url) { vc in
                     let s = UIAlertController(title: p.name, message: nil, preferredStyle: .actionSheet)
-                    s.addAction(UIAlertAction(title: "编辑", style: .default) { _ in playURLForm(vc, p) { v.refresh() } })
+                    s.addAction(UIAlertAction(title: "编辑", style: .default) { _ in playURLForm(vc, p) { _ in v.refresh() } })
                     s.addAction(UIAlertAction(title: "检测该地址", style: .default) { _ in
                         PlaySourceResolver.shared.detect(p) { ok, ms, note in
                             vc.ax_alert("检测结果", "\(ok ? "可用" : "失效") · \(ms)ms\n\(note)")

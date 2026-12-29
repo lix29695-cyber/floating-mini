@@ -131,7 +131,7 @@ final class PlayerEngine {
     }
     func seek(to seconds: Double) {
         player.seek(to: CMTime(seconds: seconds, preferredTimescale: 1),
-                    toleranceBefore: .zero, toleranceAfter: .zero, completionHandler: nil)
+                    toleranceBefore: .zero, toleranceAfter: .zero, completionHandler: { _ in })
     }
     func setRate(_ r: Float) {
         rate = r
