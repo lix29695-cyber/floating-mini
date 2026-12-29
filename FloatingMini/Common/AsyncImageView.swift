@@ -108,7 +108,7 @@ final class GradientPoster: UIView {
         let colors = Theme.gradientColors(for: seed)
         grad.colors = colors.map { $0.cgColor }
         titleLabel.text = title
-        tagLabel.text = "公开授权示范源"
+        tagLabel.text = "次元动漫 · 真实元数据"
         if rank > 0 {
             rankBadge.isHidden = false
             rankBadge.text = "\(rank)"

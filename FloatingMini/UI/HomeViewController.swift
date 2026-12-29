@@ -33,7 +33,7 @@ final class HomeViewController: UIViewController, UICollectionViewDataSource, UI
         navigationItem.rightBarButtonItem = UIBarButtonItem(barButtonSystemItem: .refresh,
                                                             target: self, action: #selector(refresh))
         let label = UILabel()
-        label.text = "次元动漫  ·  公开授权示范库"
+        label.text = "次元动漫  ·  真实元数据"
         label.textColor = Theme.text
         label.font = .systemFont(ofSize: 17, weight: .heavy)
         navigationItem.leftBarButtonItem = UIBarButtonItem(customView: label)

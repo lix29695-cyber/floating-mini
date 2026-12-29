@@ -29,7 +29,13 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
         let c = tableView.dequeueReusableCell(withIdentifier: BasicCell.reuse, for: indexPath)
         if indexPath.section == 0 {
             let s = SourceManager.shared.sources[indexPath.row]
-            let kind = s.kind == "builtin" ? "内置示范" : (s.kind == "remote" ? "远程 CMS" : "本地录入")
+            let kind: String
+            switch s.kind {
+            case "builtin": kind = "公开授权影片"
+            case "remote":  kind = "远程 CMS 契约"
+            case "anilist": kind = "真实 API 直连"
+            default:        kind = "本地录入"
+            }
             c.textLabel?.text = (s.enabled ? "● " : "○ ") + s.name + "  [\(kind)]"
             c.detailTextLabel?.text = "状态 \(s.lastStatus) · \(s.latencyMs)ms · 优先级 \(s.priority)\n" +
                                       (s.baseURL.isEmpty ? "内置数据" : s.baseURL) + " · 检测于 " + s.lastChecked
@@ -54,8 +60,13 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
             SourceManager.shared.toggle(id: s.id); self?.tv.reloadData()
         })
         a.addAction(UIAlertAction(title: "单独检测此源", style: .default) { [weak self] _ in
-            let src: ContentSource? = s.kind == "remote" ? RemoteContentSource(config: s)
-                : (s.kind == "builtin" ? LocalContentSource(config: s) : nil)
+            let src: ContentSource?
+            switch s.kind {
+            case "remote":  src = RemoteContentSource(config: s)
+            case "builtin": src = LocalContentSource(config: s)
+            case "anilist": src = AniListContentSource(config: s)
+            default:        src = nil
+            }
             guard let src = src else { self?.ax_alert("提示", "本地录入源无需网络检测"); return }
             src.check { ok, ms, note in
                 SourceManager.shared.setStatus(id: s.id, status: ok ? "可用" : "失效", note: note, latency: ms)
@@ -81,6 +92,9 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
         kindPicker.addAction(UIAlertAction(title: "远程 CMS（标准 JSON 接口）", style: .default) { [weak self] _ in
             self?.form(nil, kind: "remote")
         })
+        kindPicker.addAction(UIAlertAction(title: "AniList 实时 API（真实元数据直连）", style: .default) { [weak self] _ in
+            self?.form(nil, kind: "anilist")
+        })
         kindPicker.addAction(UIAlertAction(title: "本地录入源（离线库标记）", style: .default) { [weak self] _ in
             self?.form(nil, kind: "local")
         })
@@ -96,7 +110,9 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
         let a = UIAlertController(title: existing == nil ? "添加内容源" : "编辑内容源",
                                   message: kind == "remote"
                                     ? "远程源需提供 {baseURL}，App 会请求 {baseURL}/catalog.json"
-                                    : "本地录入源用于标记离线库，数据由后台管理系统维护",
+                                    : (kind == "anilist"
+                                       ? "直连公开 AniList GraphQL 元数据 API，实时拉取真实动漫信息"
+                                       : "本地录入源用于标记离线库，数据由后台管理系统维护"),
                                   preferredStyle: .alert)
         a.addTextField { t in t.placeholder = "名称"; t.text = existing?.name }
         if kind == "remote" {
@@ -108,7 +124,8 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
             let fs = a.textFields ?? []
             let name = fs[0].text?.trimmingCharacters(in: .whitespaces) ?? ""
             guard !name.isEmpty else { self?.ax_alert("提示", "名称不能为空"); return }
-            let url = kind == "remote" ? (fs[1].text ?? "") : (existing?.baseURL ?? "")
+            let url = kind == "remote" ? (fs[1].text ?? "")
+                : (kind == "anilist" ? "https://graphql.anilist.co" : (existing?.baseURL ?? ""))
             let key = kind == "remote" ? (fs[2].text ?? "") : (existing?.apiKey ?? "")
             let pri = Int(fs.last?.text ?? "") ?? 10
             if let ex = existing {

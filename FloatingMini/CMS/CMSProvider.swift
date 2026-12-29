@@ -35,7 +35,11 @@ final class CMSProvider {
 
     private func rebuild() {
         var cats: [AXCategory] = LocalContentSource.defaultCategories()
-        var list: [Anime] = LocalContentSource.makePayload().animes
+        // 内置可播影片是真实存在的公开授权影片 / 官方测试流，仅用于验证 AVPlayer 全链路。
+        // 归一化其评分/热度/更新时间，避免这些"线路演示"条目混入动漫排行榜/热门/最新排序。
+        var list: [Anime] = LocalContentSource.makePayload().animes.map { a in
+            var v = a; v.score = 0; v.hot = 0; v.updatedAt = ""; return v
+        }
         cats += library.categories
         list += library.animes
         for e in remoteCache.entries {
@@ -82,7 +86,7 @@ final class CMSProvider {
                 switch result {
                 case .success(let payload):
                     DispatchQueue.main.async {
-                        if src.config.kind == "remote" {
+                        if src.config.kind != "builtin" {
                             self.remoteCache.entries.removeAll { $0.sourceId == src.config.id }
                             self.remoteCache.entries.append(RemoteEntry(sourceId: src.config.id, payload: payload))
                             self.persistCache()
