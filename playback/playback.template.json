@@ -1,0 +1,1543 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-30 04:24",
+  "providerId": "my-authorized-source",
+  "note": "播放源订阅契约模板：animeId/episodeId 来自真实元数据 API，sources 需填入你有权使用的 m3u8/MP4 地址（可多条备用线路）。本模板不含任何视频地址，也不含盗版或 VIP 解析内容。",
+  "items": [
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-21",
+      "episodeId": "al-21-ep-24",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-195604",
+      "episodeId": "al-195604-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-191656",
+      "episodeId": "al-191656-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-205896",
+      "episodeId": "al-205896-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-195516",
+      "episodeId": "al-195516-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-212888",
+      "episodeId": "al-212888-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-189123",
+      "episodeId": "al-189123-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-186541",
+      "episodeId": "al-186541-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-180136",
+      "episodeId": "al-180136-ep-24",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-219548",
+      "episodeId": "al-219548-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-213805",
+      "episodeId": "al-213805-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-213457",
+      "episodeId": "al-213457-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-97940",
+      "episodeId": "al-97940-ep-24",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-205909",
+      "episodeId": "al-205909-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-207329",
+      "episodeId": "al-207329-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-269",
+      "episodeId": "al-269-ep-24",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-1735",
+      "episodeId": "al-1735-ep-24",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-204011",
+      "episodeId": "al-204011-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-1",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-2",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-3",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-4",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-5",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-6",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-7",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-8",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-9",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-10",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-11",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-12",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-13",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-14",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-15",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-16",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-17",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-18",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-19",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-20",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-21",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-22",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-23",
+      "sources": []
+    },
+    {
+      "animeId": "al-11061",
+      "episodeId": "al-11061-ep-24",
+      "sources": []
+    }
+  ]
+}

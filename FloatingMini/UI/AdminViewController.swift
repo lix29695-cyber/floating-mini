@@ -116,8 +116,10 @@ final class AdminViewController: AdminListViewController {
                 vc.push(animeManage()) },
             AdminItem(title: "📺 管理剧集", subtitle: "按番剧维护剧集列表") { vc in
                 vc.push(animePicker(purpose: .episodes)) },
+            AdminItem(title: "🎞 播放源管理（独立模块）", subtitle: "多个合法播放源 / 授权接口 / 剧集地址绑定 / 备用线路") { vc in
+                vc.push(PlaySourceManageViewController()) },
             AdminItem(title: "🔗 管理播放地址", subtitle: "按番剧/剧集维护 m3u8、mp4 线路") { vc in
-                vc.push(animePicker(purpose: .playURLs)) },
+                vc.push(PlaySourceManageViewController()) },
             AdminItem(title: "🌐 管理内容源", subtitle: "\(SourceManager.shared.sources.count) 个源 · 运行时可增删") { vc in
                 vc.push(SourceManageViewController()) },
             AdminItem(title: "⬇️ 批量更新 / 导入 JSON", subtitle: "粘贴标准 catalog.json 批量写入") { vc in
@@ -141,10 +143,10 @@ final class AdminViewController: AdminListViewController {
                     vc.ax_alert("检测完成", report.joined(separator: "\n"))
                 }
             },
-            AdminItem(title: "🩺 检测全部播放地址", subtitle: "真实网络探测所有剧集线路") { vc in
-                let all = p.allAnimes().flatMap { a in a.episodes.flatMap { $0.sources } }
-                vc.ax_alert("地址检测", "正在检测 \(all.count) 个播放地址…")
-                PlaySourceResolver.shared.detectAll(all) { r in
+            AdminItem(title: "🩺 检测全部播放地址", subtitle: "真实网络探测独立播放源模块中的所有线路") { vc in
+                let m = PlaySourceManager.shared
+                vc.ax_alert("地址检测", "正在检测 \(m.allSources().count) 个播放地址…")
+                m.checkAllSources { r in
                     let ok = r.filter { $0.1 }.count
                     let detail = r.prefix(20).map { "\($0.1 ? "✅" : "❌") \($0.0.name) \($0.3)" }.joined(separator: "\n")
                     vc.ax_alert("检测完成", "可用 \(ok)/\(r.count)\n" + detail)

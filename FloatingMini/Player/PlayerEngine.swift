@@ -60,7 +60,7 @@ final class PlayerEngine {
     func play(sources ordered: [PlayURL], startAt seconds: Double = 0) {
         guard !ordered.isEmpty else {
             state = .failed
-            delegate?.playerEngine(self, didFail: "该集没有可用播放地址，请在后台管理中补充")
+            delegate?.playerEngine(self, didFail: "该集没有可用播放地址。请到「我的 → 播放源管理 → 剧集地址绑定」添加你有权使用的 m3u8 / MP4 地址，或接入已授权的播放源。")
             return
         }
         sources = ordered

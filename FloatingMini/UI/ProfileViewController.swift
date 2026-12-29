@@ -43,7 +43,7 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
     private let headers = ["我的记录", "内容与管理", "关于"]
     private let rows: [[String]] = [
         ["观看历史", "我的收藏", "追番记录"],
-        ["内容源管理", "后台管理系统", "批量更新数据", "检测失效内容源"],
+        ["内容源管理", "后台管理系统", "批量更新数据", "检测失效内容源", "播放源管理"],
         ["数据统计与说明", "清空观看历史"]
     ]
 
@@ -71,6 +71,7 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
         case (1, 0): c.detailTextLabel?.text = "\(SourceManager.shared.sources.count) 个源（运行时可增删，无需重编译）"
         case (1, 2): c.detailTextLabel?.text = "从远程源重新拉取"
         case (1, 3): c.detailTextLabel?.text = "真实网络探测"
+        case (1, 4): c.detailTextLabel?.text = "\(PlaySourceManager.shared.providers().count) 个播放源 · \(PlaySourceManager.shared.allSources().count) 条线路"
         case (2, 0): c.detailTextLabel?.text = "\(p.allAnimes().count) 部番剧 / \(p.categories().count) 个分类"
         default: c.detailTextLabel?.text = nil
         }
@@ -100,11 +101,12 @@ final class ProfileViewController: UIViewController, UITableViewDataSource, UITa
         case (1, 1): navigationController?.pushViewController(AdminViewController(), animated: true)
         case (1, 2): batchUpdate()
         case (1, 3): checkSources()
+        case (1, 4): navigationController?.pushViewController(PlaySourceManageViewController(), animated: true)
         case (2, 0):
             ax_alert("关于本 App",
                 "三模块架构：CMS 内容系统 / 播放源系统 / AVPlayer 播放器。\n\n" +
                 "当前内容库：\(p.allAnimes().count) 部、\(p.categories().count) 个分类、\(SourceManager.shared.sources.count) 个内容源。\n\n" +
-                "内置为公开授权示范片源（CC 开放电影 + 官方测试流），真实可播。要扩充大量动漫，请在「内容源管理」接入你自己有权使用的 CMS 服务，或用「后台管理系统」导入标准 JSON —— 全程无需重新编译 IPA。")
+                "内容库由 AniList / Kitsu 真实元数据契约构成，不含任何测试视频条目。真实播放地址由独立的「播放源管理」模块按番剧/剧集绑定（支持多备用线路、授权订阅与正版平台接口预留）；请接入你有权使用的 CMS 与视频服务，全程无需重新编译 IPA。")
         case (2, 1):
             let a = UIAlertController(title: "清空观看历史", message: "将删除全部历史与进度记忆", preferredStyle: .alert)
             a.addAction(UIAlertAction(title: "清空", style: .destructive) { [weak self] _ in

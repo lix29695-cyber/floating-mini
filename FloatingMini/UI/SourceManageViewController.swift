@@ -31,7 +31,7 @@ final class SourceManageViewController: UIViewController, UITableViewDataSource,
             let s = SourceManager.shared.sources[indexPath.row]
             let kind: String
             switch s.kind {
-            case "builtin": kind = "公开授权影片"
+            case "builtin": kind = "内置分类基准"
             case "remote":  kind = "远程 CMS 契约"
             case "anilist": kind = "真实 API 直连"
             default:        kind = "本地录入"

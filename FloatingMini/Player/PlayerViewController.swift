@@ -27,6 +27,7 @@ final class PlayerViewController: UIViewController, PlayerEngineDelegate, AVPict
     private var pip: AVPictureInPictureController?
 
     private var dragging = false
+    private var resolvedSources: [PlayURL] = []
     private var lastSave: TimeInterval = 0
     private var controlsHidden = false
     private var hideTimer: Timer?
@@ -175,13 +176,34 @@ final class PlayerViewController: UIViewController, PlayerEngineDelegate, AVPict
     }
 
     private func start() {
-        let preferredKey = "ax.preferredLine." + anime.id
-        let preferred = UserDefaults.standard.string(forKey: preferredKey)
-        let ordered = PlaySourceResolver.ordered(episode.sources, preferredId: preferred)
-        let saved = UserStore.shared.savedProgress(animeId: anime.id, episodeId: episode.id)
         titleLabel.text = anime.title + " · " + episode.title
-        statusLabel.text = saved > 1 ? "已记忆进度 \(fmt(saved))，正在续播…" : "正在加载…"
-        engine.play(sources: ordered, startAt: saved)
+        statusLabel.isHidden = false
+        statusLabel.text = "正在解析播放地址…"
+        // 由独立播放源模块聚合：用户自定义绑定 + 授权订阅 / 正版平台接口
+        PlaySourceManager.shared.resolve(animeId: anime.id, episodeId: episode.id) { [weak self] result in
+            guard let self = self else { return }
+            switch result {
+            case .success(let urls):
+                self.resolvedSources = urls
+                let preferred = UserDefaults.standard.string(forKey: "ax.preferredLine." + self.anime.id)
+                let ordered = PlaySourceResolver.ordered(urls, preferredId: preferred)
+                let saved = UserStore.shared.savedProgress(animeId: self.anime.id, episodeId: self.episode.id)
+                self.statusLabel.text = saved > 1 ? "已记忆进度 \(self.fmt(saved))，正在续播…" : "正在加载…"
+                self.engine.play(sources: ordered, startAt: saved)
+            case .failure(let e):
+                self.resolvedSources = []
+                self.showPlaybackError(e)
+            }
+        }
+    }
+
+    /// 明确错误：标题 + 原因 + 可操作建议（要求 7）
+    private func showPlaybackError(_ e: PlaybackError) {
+        loading.stopAnimating()
+        statusLabel.isHidden = false
+        statusLabel.text = "【\(e.title)】\n" + (e.errorDescription ?? "播放地址不可用") + "\n\n建议：" + e.recovery
+        lineLabel.text = "无可用线路 · 到「我的 → 播放源管理」配置"
+        playBtn.setImage(UIImage(systemName: "play.fill"), for: .normal)
     }
 
     // MARK: - Actions
@@ -248,8 +270,14 @@ final class PlayerViewController: UIViewController, PlayerEngineDelegate, AVPict
     }
 
     @objc private func chooseLine() {
-        let s = UIAlertController(title: "播放线路（支持失败自动切换）", message: nil, preferredStyle: .actionSheet)
-        for (i, p) in episode.sources.enumerated() {
+        let lines = engine.sources.isEmpty ? resolvedSources : engine.sources
+        guard !lines.isEmpty else {
+            showPlaybackError(.notConfigured); return
+        }
+        let s = UIAlertController(title: "播放线路（支持失败自动切换）",
+                                  message: "共 \(lines.count) 条备用线路 · 来源：独立播放源管理模块",
+                                  preferredStyle: .actionSheet)
+        for (i, p) in lines.enumerated() {
             let mark = i == engine.currentIndex ? " ●" : ""
             s.addAction(UIAlertAction(title: "\(p.name) · \(p.quality)\(mark)", style: .default) { [weak self] _ in
                 guard let self = self else { return }
@@ -259,8 +287,9 @@ final class PlayerViewController: UIViewController, PlayerEngineDelegate, AVPict
         }
         let detect = UIAlertAction(title: "检测全部线路可达性", style: .default) { [weak self] _ in
             guard let self = self else { return }
+            self.statusLabel.isHidden = false
             self.statusLabel.text = "正在检测线路…"
-            PlaySourceResolver.shared.detectAll(self.episode.sources) { results in
+            PlaySourceResolver.shared.detectAll(lines) { results in
                 let txt = results.map { "\($0.1 ? "✅" : "❌") \($0.0.name) \($0.3)" }.joined(separator: "\n")
                 self.statusLabel.text = txt
             }
@@ -313,7 +342,10 @@ final class PlayerViewController: UIViewController, PlayerEngineDelegate, AVPict
     }
     func playerEngine(_ engine: PlayerEngine, didFail message: String) {
         statusLabel.isHidden = false
-        statusLabel.text = message
+        // 明确错误 + 可操作建议；若为最终失败，归类为「全部线路不可用」
+        let final = message.contains("全部") || message.contains("没有可用播放地址")
+        let e: PlaybackError = final ? .allFailed(engine.sources.count, message) : .decodeFailed(message)
+        statusLabel.text = "【\(e.title)】\n" + message + "\n\n建议：" + e.recovery
     }
     func playerEngine(_ engine: PlayerEngine, didSwitchTo url: PlayURL, index: Int, total: Int) {
         lineLabel.text = "线路 \(index + 1)/\(total) · \(url.name)"

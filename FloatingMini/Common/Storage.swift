@@ -16,6 +16,7 @@ final class Storage {
         static let favorites    = "ax.favorites.v1"
         static let followed     = "ax.followed.v1"
         static let progress     = "ax.progress.v1"       // episodeKey -> 秒
+        static let playback     = "ax.playback.v1"       // 播放源管理模块（providers + bindings）
     }
 
     func load<T: Decodable>(_ type: T.Type, key: String) -> T? {

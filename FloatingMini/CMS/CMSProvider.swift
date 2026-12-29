@@ -35,11 +35,11 @@ final class CMSProvider {
 
     private func rebuild() {
         var cats: [AXCategory] = LocalContentSource.defaultCategories()
-        // 内置可播影片是真实存在的公开授权影片 / 官方测试流，仅用于验证 AVPlayer 全链路。
-        // 归一化其评分/热度/更新时间，避免这些"线路演示"条目混入动漫排行榜/热门/最新排序。
-        var list: [Anime] = LocalContentSource.makePayload().animes.map { a in
-            var v = a; v.score = 0; v.hot = 0; v.updatedAt = ""; return v
-        }
+        // 重要：内置的公开测试流 / 开放电影不再是「动漫条目」。
+        // 用户明确要求不得用 Big Buck Bunny 等测试视频冒充动漫，因此内容库只由
+        // 「真实元数据契约(AniList/Kitsu) + 用户本地录入/导入」构成；
+        // 测试流仅保留在 Playback 模块的「播放器链路自检」里，明确标注非动漫且不关联任何剧集。
+        var list: [Anime] = []
         cats += library.categories
         list += library.animes
         for e in remoteCache.entries {

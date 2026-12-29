@@ -3,11 +3,12 @@ import Foundation
 // 内容源管理：运行时增删改、启停切换、优先级、失效检测、持久化。
 // 所有配置存于 UserDefaults，添加/修改内容源无需重新编译 IPA。
 //
-// 默认内置 4 个**真实合法**内容源（元数据全部来自公开 API / 公开授权影片）：
+// 默认内置 4 个**真实合法**内容源（均为真实动漫元数据，不含测试视频）：
 //   1. AniList 真实元数据 · CDN 标准契约（jsDelivr 加速）
 //   2. Kitsu  真实元数据 · CDN 标准契约（GitHub raw）
 //   3. AniList 实时 API  · App 内 GraphQL 直连
-//   4. 公开授权影片      · 真实可播 HLS 锚点
+//   4. 内置分类基准      · 仅提供默认分类，不产生任何动漫条目
+// 播放地址由独立的 PlaySourceManager 管理，与内容源职责分离。
 final class SourceManager {
     static let shared = SourceManager()
 
